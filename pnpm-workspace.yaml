@@ -1,0 +1,7 @@
+# pnpm workspace 配置
+# 【关键】声明所有 workspace 包
+packages:
+  - 'main/*'           # 主应用
+  - 'app1/app/*'       # app1 下的所有子项目
+  - 'app2/app/*'       # app2 下的所有子项目
+  - 'app3/app/*'       # app3 下的所有子项目

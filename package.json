@@ -1,0 +1,16 @@
+{
+  "name": "microfrontend-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "dev:main": "pnpm -F main-app dev",
+    "dev:vue": "pnpm -F vue-subapp dev",
+    "build:all": "pnpm -r build"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
